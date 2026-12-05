@@ -83,7 +83,7 @@ with st.sidebar:
         format="%d"
     )
     preferential_mortgage = st.checkbox("Льготная ипотека")
-    option_higher_rate = st.checkbox("Без зарплатного проекта и страховки (ставка выше)")
+    option_higher_rate = st.checkbox("Стандартные условия без скидок")
 
     st.markdown("## Какую недвижимость ищем")
     selected_region = st.selectbox("Регион", ['Все регионы'] + sorted(df_flats_all['region'].unique()))
